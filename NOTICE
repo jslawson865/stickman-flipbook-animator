@@ -1,0 +1,18 @@
+NOTICE
+
+This project was developed with substantial AI-assisted code generation
+using Grok (SpaceXSI). All generated code has been reviewed, tested, and
+modified by the human author (Jason Lawson). AI output is provided without
+warranty and does not constitute legal advice regarding licensing.
+
+Third-party dependencies and their licenses:
+- hive / hive_flutter — BSD-3-Clause
+- image — MIT
+- share_plus — BSD-3-Clause
+- video_player — BSD-3-Clause
+- uuid — MIT
+- path_provider — BSD-3-Clause
+- vector_math — BSD-3-Clause / MIT
+
+See pubspec.yaml for version pins. License texts available via
+https://pub.dev for each package.
