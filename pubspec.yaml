@@ -1,0 +1,36 @@
+name: stickman_flipbook_animator
+description: Draw stickmen, create funny and epic stories, and animate flipbooks on your phone
+publish_to: 'none'
+version: 1.0.0+1
+
+environments:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_markdown: ^0.7.4
+  image: ^4.5.3
+  vector_math: ^2.1.4
+  path_provider: ^2.1.4
+  intl: ^0.19.0
+  shared_preferences: ^2.3.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  uuid: ^4.5.0
+  cached_network_image: ^3.4.1
+  video_player: ^2.9.1
+  flutter_svg: ^2.0.10
+  share_plus: ^10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
